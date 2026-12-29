@@ -19,7 +19,7 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block;outline:0}
 const $=i=>document.getElementById(i),t0=performance.now();
 // 빌드마다 파일 이름이 다르다(Build/번호.*). 늘 새 번호를 먼저 물어서, 옛 파일과 새 파일이 섞여 글자가 뒤바뀌는 일을 막는다
 (async()=>{
-  let v='48';
+  let v='49';
   try{const r=await fetch('version.txt?'+Date.now(),{cache:'no-store'}),t=(await r.text()).trim();if(r.ok&&/^\d+$/.test(t))v=t}catch(e){}
   try{if(localStorage.getItem('bgBuild')!==v){indexedDB.deleteDatabase('UnityCache');localStorage.setItem('bgBuild',v)}}catch(e){}
   const B='Build/'+v+'.';
